@@ -815,3 +815,50 @@ h3 {
     }
 }
 
+
+/* Application hub refinement */
+:root{--max-width:1120px;--text-soft:#a3a8b0;--text-muted:#b5b9c0;--radius-lg:16px;--radius-md:12px;--shadow:none}
+html{scroll-padding-top:6rem}
+body{background:var(--bg)}
+.site-header{position:relative;flex-wrap:wrap;gap:.5rem 1.5rem;background:var(--bg);backdrop-filter:none}
+.nav-links{flex-wrap:wrap;gap:.25rem 1rem}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+.section{padding:3.25rem 0}
+.hero.section{min-height:0;padding:2.75rem 0 1.75rem}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;letter-spacing:-.045em;margin-bottom:.7rem}
+h2{font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.15;letter-spacing:-.035em}
+h3{font-size:1.35rem;line-height:1.2}
+.hero-text{font-size:1.05rem;max-width:64ch}
+.featured-section.section{padding:0 0 1rem}
+.case-feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);padding:clamp(1.25rem,4vw,3rem);border:1px solid #63533a;border-radius:16px;background:#181715;color:#f3eee4}
+.case-copy,.case-dossier{min-width:0}
+.case-kicker{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;color:#d2b780;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.case-status{border:1px solid #776447;padding:.25rem .5rem;letter-spacing:.05em;border-radius:4px}
+.case-feature h2{font-size:clamp(2.25rem,5vw,4rem);letter-spacing:.045em;line-height:1.05;margin:.9rem 0 .6rem}
+.case-headline{font-family:Georgia,serif;font-size:clamp(1.35rem,2.5vw,1.85rem);color:#e4cfab;margin-bottom:1rem}
+.case-description{color:#d2cdc4;max-width:58ch;margin-bottom:.8rem}
+.case-button{background:#d2b780;color:#171511;border-color:#d2b780;margin-top:.65rem}
+.case-button:hover{background:#ead4a8;color:#171511}
+.case-note{font-size:.82rem;color:#bcb4a7;margin:.85rem 0 0}
+.case-dossier{align-self:center;border:1px solid #60513b;border-top:3px solid #b59a69;background:#22201b;padding:clamp(1rem,3vw,1.75rem)}
+.case-dossier h3{font-family:Georgia,serif;color:#f3eee4;font-weight:500;margin-bottom:1rem}
+.case-formats{list-style:none;margin:0;padding:0}
+.case-formats li{padding:.55rem 0;border-bottom:1px solid #51483b;color:#dfd8cb;font-size:.9rem}
+.section-heading{margin-bottom:1.5rem}
+.app-grid{gap:1rem}
+.app-card,.app-card:hover{background:var(--surface);box-shadow:none;transform:none;min-height:0;grid-template-columns:76px minmax(0,1fr);gap:1.1rem;padding:1.35rem}
+.app-card::before{display:none}
+.app-icon-placeholder{width:76px;height:76px;border-radius:17px;box-shadow:none}
+.app-actions{padding-top:.7rem}
+.button{border-radius:8px;transition:background 150ms ease,color 150ms ease}
+.button:hover{transform:none}
+.store-badge.unavailable{opacity:1;background:transparent;border:0;padding:.35rem .2rem;min-width:0;min-height:44px}
+.store-badge-label{font-size:.72rem}
+.store-badge strong{font-size:.8rem;color:var(--text-muted)}
+.contact-card-large{background:var(--surface);box-shadow:none;padding:clamp(1.25rem,4vw,2.5rem)}
+.site-footer{flex-wrap:wrap;gap:.75rem}
+a:focus-visible{outline:2px solid #d2b780;outline-offset:4px}
+@media(max-width:900px){.case-feature{grid-template-columns:1fr}.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-card,.app-card:hover{grid-template-columns:1fr}.app-icon-placeholder{justify-self:start}}
+@media(max-width:620px){.section{padding:2.25rem 0}.hero.section{padding:1.5rem 0}.site-header{padding:.65rem 0}.nav-links{gap:.15rem .85rem}.nav-links a{font-size:.82rem}.app-grid{grid-template-columns:1fr}.app-card,.app-card:hover{grid-template-columns:64px minmax(0,1fr);padding:1rem;gap:.8rem}.app-icon-placeholder{width:64px;height:64px;border-radius:14px}.app-actions,.store-badges{width:100%;gap:.5rem}.app-actions .button{width:auto;max-width:100%;padding:.65rem .8rem}.case-button{width:100%}.case-feature h2{letter-spacing:.025em}.studio-values{margin-top:1.25rem}.site-footer{padding:1.25rem 0}}
+@media(max-width:360px){.app-card,.app-card:hover{grid-template-columns:1fr}.nav-links{gap:.15rem .6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
