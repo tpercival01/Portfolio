@@ -5,32 +5,32 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Percival Studio | Independent Apps & Games</title>
+    <title>Thomas Percival | Independent Apps & Games</title>
 
     <meta
         name="description"
-        content="Percival Studio creates focused independent apps, games and strange little digital experiences. Small apps, fair prices, no ads and no subscriptions."
+        content="Explore independent apps, games and interactive experiences by Thomas Percival, including CASE ZERO."
     />
 
-    <link rel="canonical" href="https://thomaspercival.dev/" />
+    <link rel="canonical" href="https://apps.thomaspercival.dev/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Percival Studio" />
-    <meta property="og:title" content="Percival Studio | Independent Apps & Games" />
+    <meta property="og:title" content="Thomas Percival | Independent Apps & Games" />
     <meta
         property="og:description"
-        content="Focused independent apps, games and strange little experiences. Small apps, fair prices, no ads and no subscriptions."
+        content="Explore independent apps, games and interactive experiences by Thomas Percival, including CASE ZERO."
     />
-    <meta property="og:url" content="https://thomaspercival.dev/" />
+    <meta property="og:url" content="https://apps.thomaspercival.dev/" />
 
     <meta
         property="og:image"
-        content="https://thomaspercival.dev/assets/percival-studio-og.png"
+        content="https://apps.thomaspercival.dev/assets/percival-studio-og.png"
     />
     <meta
         property="og:image:secure_url"
-        content="https://thomaspercival.dev/assets/percival-studio-og.png"
+        content="https://apps.thomaspercival.dev/assets/percival-studio-og.png"
     />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
@@ -44,15 +44,15 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
         name="twitter:title"
-        content="Percival Studio | Independent Apps & Games"
+        content="Thomas Percival | Independent Apps & Games"
     />
     <meta
         name="twitter:description"
-        content="Focused independent apps, games and strange little experiences. Small apps, fair prices, no ads and no subscriptions."
+        content="Explore independent apps, games and interactive experiences by Thomas Percival, including CASE ZERO."
     />
     <meta
         name="twitter:image"
-        content="https://thomaspercival.dev/assets/percival-studio-og.png"
+        content="https://apps.thomaspercival.dev/assets/percival-studio-og.png"
     />
     <meta
         name="twitter:image:alt"
@@ -83,6 +83,7 @@
         </a>
 
         <nav class="nav-links" aria-label="Primary navigation">
+            <a href="#featured">Featured</a>
             <a href="#apps">Apps</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
@@ -93,45 +94,38 @@
 
         <!-- HERO -->
 
-        <section class="hero section">
+        <section class="hero section" aria-labelledby="intro-title">
             <div class="hero-copy">
-
-                <p class="eyebrow">
-                    Independent software studio
-                </p>
-
-                <h1>
-                    Apps, games and strange little experiences.
-                </h1>
-
-                <p class="hero-text">
-                    Percival Studio builds focused mobile products with distinct ideas,
-                    strong identities and as little unnecessary clutter as possible.
-                </p>
-
-                <p class="studio-promise" aria-label="Percival Studio pricing promise">
-                    Small apps. Fair prices. No ads. No subscriptions.
-                </p>
-
-                <div class="hero-actions">
-
-                    <a
-                        class="button primary"
-                        href="#apps"
-                    >
-                        Explore the apps
-                    </a>
-
-                    <a
-                        class="button secondary"
-                        href="#about"
-                    >
-                        About the studio
-                    </a>
-
-                </div>
-
+                <p class="eyebrow">Percival Studio / Independent developer</p>
+                <h1 id="intro-title">Thomas Percival</h1>
+                <p class="hero-text">I build software, applications and interactive experiences with a focus on thoughtful design and practical functionality.</p>
             </div>
+        </section>
+        <section id="featured" class="section featured-section" aria-labelledby="case-zero-title">
+            <article class="case-feature">
+                <div class="case-copy">
+                    <p class="case-kicker">Featured project <span class="case-status">Private beta</span></p>
+                    <h2 id="case-zero-title">CASE ZERO</h2>
+                    <p class="case-headline">Every clue tells a story.</p>
+                    <p class="case-description">An independent interactive detective game platform. Examine evidence, connect clues, question suspects and uncover the truth through original fictional investigations.</p>
+                    <p class="case-description">Play alone, investigate with a friend or take on a character in a multiplayer mystery party.</p>
+                    <a class="button case-button" href="https://casezero.thomaspercival.dev">Explore CASE ZERO</a>
+                    <p class="case-note">Currently in private evaluation. Public gameplay is not yet available.</p>
+                </div>
+                <div class="case-dossier">
+                    <p class="case-kicker">Investigation formats / Browser</p>
+                    <h3>Choose your assignment.</h3>
+                    <ul class="case-formats">
+                        <li>Singleplayer investigations</li>
+                        <li>Two-player cooperative cases</li>
+                        <li>Interactive evidence boards</li>
+                        <li>Free miniature daily mysteries</li>
+                        <li>Six-player roleplaying parties</li>
+                        <li>Mobile-friendly gameplay</li>
+                    </ul>
+                    <p class="case-note">Features in private evaluation</p>
+                </div>
+            </article>
         </section>
 
 
@@ -150,7 +144,7 @@
                 </h2>
 
                 <p>
-                    Focused independent products for iPhone, with Android versions following where they fit.
+                    Mobile apps and games from Percival Studio. Availability is shown for each product.
                 </p>
 
             </div>
@@ -163,17 +157,14 @@
 
                 <article class="app-card" id="fewer-photos">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/fewer-photos/icon.png"
                         alt="Fewer Photos app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">iPhone · Android planned</p>
 
                         <h3>
                             Fewer Photos
@@ -229,17 +220,14 @@
 
                 <article class="app-card" id="gardenfolk">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/gardenfolk/icon.png"
                         alt="Gardenfolk app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">iPhone · Android planned</p>
 
                         <h3>
                             Gardenfolk
@@ -295,17 +283,14 @@
 
                 <article class="app-card" id="bookroom">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/bookroom/icon.png"
                         alt="Brassleaf app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">iPhone · Android planned</p>
 
                         <h3>
                             Brassleaf
@@ -361,17 +346,14 @@
 
                 <article class="app-card" id="proven">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/proven/icon.png"
                         alt="PROVEN app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">iPhone · Android planned</p>
 
                         <h3>
                             PROVEN
@@ -423,17 +405,14 @@
 
                 <article class="app-card" id="relicbound">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/relicbound/icon.png"
                         alt="Relicbound app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">iPhone · Android planned</p>
 
                         <h3>
                             Relicbound
@@ -485,17 +464,14 @@
 
                 <article class="app-card" id="missing-walk">
 
-                    <img
-                        class="app-icon-placeholder"
+                    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
                         src="./assets/apps/the-missing-walk/icon.png"
                         alt="The Missing Walk app icon"
                     />
 
                     <div class="app-card-content">
 
-                        <p class="app-platform">
-                            iPhone · Android
-                        </p>
+                        <p class="app-platform">In development · Mobile game</p>
 
                         <h3>
                             The Missing Walk
@@ -550,17 +526,14 @@
 
 <article class="app-card" id="tap-n-sound">
 
-    <img
-        class="app-icon-placeholder"
+    <img loading="lazy" decoding="async" width="110" height="110" class="app-icon-placeholder"
         src="./assets/apps/tap-n-sound/icon.png"
         alt="Tap n’ Sound app icon"
     />
 
     <div class="app-card-content">
 
-        <p class="app-platform">
-            iPhone · iPad
-        </p>
+        <p class="app-platform">iPhone · iPad · Free</p>
 
         <h3>
             Tap n’ Sound
@@ -622,19 +595,19 @@
 
                 <p>
                     Percival Studio is an independent software studio by Thomas Percival,
-                    building mobile apps, games and experiments across iPhone and Android.
+                    building mobile apps, browser games and experimental interactive experiences.
                     The aim is simple: useful or interesting software, kept focused and sold fairly.
                 </p>
 
                 <div class="studio-values" aria-label="Percival Studio principles">
                     <div class="studio-value">
                         <strong>Fair by default</strong>
-                        <span>Free when that makes sense. Otherwise, a small one-time price.</span>
+                        <span>Pricing appropriate to each product, with clear terms.</span>
                     </div>
 
                     <div class="studio-value">
                         <strong>No attention tax</strong>
-                        <span>No ads. No subscriptions. No recurring charge just to keep using an app.</span>
+                        <span>Avoid unnecessary distractions and recurring charges where they do not add value.</span>
                     </div>
 
                     <div class="studio-value">
@@ -663,14 +636,14 @@
                 </h2>
 
                 <p>
-                    Found something you love, hate, or think could be better? Feedback is always welcome — and genuinely encouraged.
+                    For product support, questions or feedback, contact me directly.
                 </p>
 
                 <div class="hero-actions">
 
                     <a
                         class="button primary"
-                        href="mailto:thomaspercival@live.co.uk?subject=Percival%20Studio%20feedback"
+                        href="mailto:support@thomaspercival.dev"
                     >
                         Send feedback
                     </a>
@@ -699,6 +672,7 @@
             © 2026 Percival Studio · Thomas Percival
         </p>
 
+    <a href="mailto:support@thomaspercival.dev">Contact support</a>
     </footer>
 
 </body>
