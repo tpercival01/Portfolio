@@ -924,3 +924,41 @@ body{background:radial-gradient(ellipse at 12% 0%,#38264b 0,transparent 36rem),r
 @media(max-width:900px){.case-feature{grid-template-columns:1fr;gap:2rem}.case-dossier{transform:none}.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.section,.site-header,.site-footer{width:calc(100% - 1.5rem)}.site-header{justify-content:center;text-align:center;gap:.25rem}.nav-links{justify-content:center;width:100%;gap:.15rem}.nav-links a{padding:0 .55rem}.hero.section{padding:2rem 0}.hero h1{font-size:clamp(2.7rem,10vw,4rem)}.case-feature{padding:1.25rem;gap:1.5rem;border-radius:19px}.case-feature h2{font-size:clamp(2.7rem,10vw,4rem)}.case-dossier{padding:1rem}.case-kicker{letter-spacing:.08em}.app-grid{grid-template-columns:1fr;gap:.85rem}.app-card,.app-card:hover{display:grid;grid-template-columns:68px minmax(0,1fr);gap:.9rem;padding:1rem}.app-icon-placeholder{width:68px;height:68px;align-self:start;margin:.25rem 0}.app-card-content{text-align:left}.app-card-content>p:not(.app-platform){margin-inline:0}.app-actions,.store-badges{justify-content:flex-start}.app-card .button{width:auto;min-height:44px}.store-badge.unavailable{min-height:0}.site-footer{justify-content:center;text-align:center}}
 @media(max-width:350px){.app-card,.app-card:hover{grid-template-columns:1fr}.app-icon-placeholder{justify-self:center}.app-card-content{text-align:center}.app-actions,.store-badges{justify-content:center}}
+
+/* Compact featured project and File Axiom catalogue card */
+.case-feature {
+    gap: clamp(1.25rem, 3vw, 3rem);
+    padding: clamp(1.25rem, 2.8vw, 2.75rem);
+}
+.case-feature h2 {
+    font-size: clamp(2.4rem, 4.5vw, 4.75rem);
+}
+.case-headline {
+    font-size: clamp(1.25rem, 2vw, 1.9rem);
+    margin-bottom: .75rem;
+}
+.case-dossier {
+    padding: clamp(1rem, 1.8vw, 1.5rem);
+}
+.case-dossier h3 {
+    font-size: clamp(1.3rem, 1.8vw, 1.8rem);
+    margin-bottom: .65rem;
+}
+.case-formats li {
+    padding: .35rem 0;
+}
+.case-button {
+    padding: .75rem 1.15rem;
+}
+#file-axiom {
+    --card-tint: #233a43;
+    --card-accent: #a5e2e3;
+}
+@media (max-width: 900px) {
+    .case-feature { gap: 1.25rem; }
+}
+@media (max-width: 620px) {
+    .case-feature { padding: 1.15rem; gap: 1rem; }
+    .case-feature h2 { font-size: clamp(2.2rem, 8.5vw, 3.2rem); }
+    .case-dossier { padding: .9rem; }
+}
